@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #f3eee4;
+  --color-card: #fffcf7;
+  --color-ink: #1c2822;
+  --color-muted: #5c6b62;
+  --color-line: #e6d9c6;
+  --color-leaf: #1b6b45;
+  --color-leaf-soft: #e5f4eb;
+  --color-saffron: #e08a2c;
+  --color-saffron-soft: #fff3e2;
+  --color-limit: #a33b2b;
+  --color-limit-soft: #fdecea;
+  --color-ok: #8a5a12;
+  --color-ok-soft: #fff6e4;
+  --font-sans: ui-rounded, "Avenir Next", "Segoe UI", sans-serif;
+  --font-serif: "Iowan Old Style", Palatino, Georgia, ui-serif, serif;
+}
+
+html {
+  background: #1b6b45;
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: #1b6b45;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  font-size: 16px;
+}
+
+.font-urdu {
+  font-family: "Noto Nastaliq Urdu", "Noto Naskh Arabic", "Geeza Pro", serif;
+  font-size: 1.45rem;
+  line-height: 2;
+}
+
+:focus-visible {
+  outline: 3px solid #e08a2c;
+  outline-offset: 2px;
+}
+
+input[type='checkbox'] {
+  accent-color: #1b6b45;
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
